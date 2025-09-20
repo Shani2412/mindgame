@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="mindgame.css">
+</head>
+<body>
+    <div class="game-header">
+        <h1>🧠 Memory Card Game</h1>
+        <div class="game-stats">
+            <div class="stat">Moves: <span id="moves">0</span></div>
+            <div class="stat">Time: <span id="time">00:00</span></div>
+            <div class="stat">Matches: <span id="matches">0</span></div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="btn" onclick="startNewGame()">New Game</button>
+        <button class="btn difficulty" onclick="toggleDifficulty()">Difficulty: <span id="difficulty">Easy</span></button>
+        <button class="btn" onclick="showHint()">Hint</button>
+    </div>
+
+    <div class="game-board" id="gameBoard"></div>
+
+    <div class="game-message hidden" id="gameMessage"></div>
+
+    <script src="mindgame.js"></script>
+</body>
+</html>
